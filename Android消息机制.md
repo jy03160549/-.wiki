@@ -15,6 +15,7 @@ private static void prepare(boolean quitAllowed) {
 初始化MessageQueue队列
 
 启动消息循环  Looper.loop();
+          //
 public static void loop() {
         final Looper me = myLooper();
         if (me == null) {
