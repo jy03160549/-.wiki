@@ -1,6 +1,6 @@
 HTTP请求消息实例：<br>
 GET /hello.htm HTTP/1.1 <br>
-Accept: */* <br>
+Accept: */*    <br>
 Accept-Language: zh-cn <br>
 Accept-Encoding: gzip, deflate <br>
 If-Modified-Since: Wed, 17 Oct 2007 02:15:55 GMT <br>
