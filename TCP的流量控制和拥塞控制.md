@@ -6,4 +6,6 @@ TCP的流量控制
 
 ![](http://blog.chinaunix.net/attachment/201402/17/26275986_1392629245IG6b.png)
 
+![](http://blog.chinaunix.net//attachment/201402/17/26275986_1392629231ue0O.png)
+
 
