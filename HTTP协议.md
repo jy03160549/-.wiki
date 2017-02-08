@@ -43,18 +43,18 @@ eg：HTTP/1.1 200 OK （CRLF）
 
 HTTP的请求方法包括如下几种：
 
-q      GET
+      GET
 
-q      POST
+      POST
 
-q      HEAD
+      HEAD
 
-q      PUT
+      PUT
 
-q      DELETE
+      DELETE
 
-q      OPTIONS
+      OPTIONS
 
-q      TRACE
+      TRACE
 
-q      CONNECT
+     CONNECT
