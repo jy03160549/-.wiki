@@ -1,0 +1,3 @@
+在uis中，有个TBL_STORAGE_VOLUME表，它的联合索引是 key 'STORAGE_VOLUME_Index' ('HOST_ID','DOMAIN_ID')
+HOST_ID的选择性为0.0702，DOMAIN_ID的选择性为0.9825。
+将联合索引修改为key 'STORAGE_VOLUME_Index' ('DOMAIN_ID','HOST_ID')。
